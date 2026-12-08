@@ -1,0 +1,6 @@
+Expresso
+Latte
+Americano
+Cappuccino
+Latte
+Americano
